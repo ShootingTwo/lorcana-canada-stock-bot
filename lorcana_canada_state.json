@@ -199,7 +199,7 @@
   },
   "Face to Face Games::15217894064500": {
     "available": true,
-    "price": 99.99,
+    "price": 69.99,
     "product_id": "15217894064500",
     "set": "Hyperia City",
     "store": "Face to Face Games",
@@ -378,7 +378,7 @@
     "url": "https://www.hobbiesville.com/products/disney-lorcana-hyperia-city-trove-pre-order"
   },
   "Hobbiesville::9237841641610": {
-    "available": false,
+    "available": true,
     "price": 18995.0,
     "product_id": "9237841641610",
     "set": "Into the Inkdark",
