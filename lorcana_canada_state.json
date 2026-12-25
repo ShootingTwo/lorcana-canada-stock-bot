@@ -396,8 +396,8 @@
     "url": "https://www.hobbiesville.com/products/disney-lorcana-cosmic-quest-trove-pre-order"
   },
   "Hobbiesville::9070300004490": {
-    "available": false,
-    "price": 19525.0,
+    "available": true,
+    "price": 15995.0,
     "product_id": "9070300004490",
     "set": "Hyperia City",
     "store": "Hobbiesville",
@@ -405,8 +405,8 @@
     "url": "https://www.hobbiesville.com/products/disney-lorcana-hyperia-city-booster-box-pre-order"
   },
   "Hobbiesville::9070302462090": {
-    "available": false,
-    "price": 7495.0,
+    "available": true,
+    "price": 5995.0,
     "product_id": "9070302462090",
     "set": "Hyperia City",
     "store": "Hobbiesville",
