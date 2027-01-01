@@ -388,7 +388,7 @@
   },
   "Hobbiesville::16349288857738": {
     "available": false,
-    "price": 16735.0,
+    "price": 17995.0,
     "product_id": "16349288857738",
     "set": "Cosmic Quest",
     "store": "Hobbiesville",
@@ -405,8 +405,8 @@
     "url": "https://www.hobbiesville.com/products/disney-lorcana-cosmic-quest-trove-pre-order"
   },
   "Hobbiesville::9070300004490": {
-    "available": false,
-    "price": 15995.0,
+    "available": true,
+    "price": 20995.0,
     "product_id": "9070300004490",
     "set": "Hyperia City",
     "store": "Hobbiesville",
@@ -424,7 +424,7 @@
   },
   "Hobbiesville::9237841641610": {
     "available": false,
-    "price": 17665.0,
+    "price": 18995.0,
     "product_id": "9237841641610",
     "set": "Into the Inkdark",
     "store": "Hobbiesville",
@@ -559,7 +559,7 @@
   },
   "Manta Trading::9445815845083": {
     "available": true,
-    "price": 19013.0,
+    "price": 19029.0,
     "product_id": "9445815845083",
     "set": "Hyperia City",
     "store": "Manta Trading",
@@ -568,7 +568,7 @@
   },
   "Manta Trading::9525546549467": {
     "available": true,
-    "price": 9311.0,
+    "price": 9251.0,
     "product_id": "9525546549467",
     "set": "Hyperia City",
     "store": "Manta Trading",
